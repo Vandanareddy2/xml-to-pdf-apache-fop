@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoices>
+
+    <invoice>
+        <invoiceNumber>INV-1001</invoiceNumber>
+        <invoiceDate>2025-01-12</invoiceDate>
+        <customerName>John Doe</customerName>
+        <amount>250.00</amount>
+    </invoice>
+
+    <invoice>
+        <invoiceNumber>INV-1002</invoiceNumber>
+        <invoiceDate>2025-01-13</invoiceDate>
+        <customerName>Jane Smith</customerName>
+        <amount>420.00</amount>
+    </invoice>
+
+</invoices>
